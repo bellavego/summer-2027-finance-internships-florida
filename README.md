@@ -2,9 +2,17 @@
 
 Summer 2027 finance internships still open in Miami, Tampa, Orlando, Jacksonville and the rest of Florida, for current juniors (class of 2028): real estate, investment banking and trading.
 
-**14 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-search).
+**14 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-account).** Free account with Google, no card. You need it to apply.
+
+**Newest free jobs**
+
+- [2027 Investment Banking Summer Analyst Program](https://www.bellavego.com/jobs/hyde-park-capital-2027-investment-banking-summer-analyst-program-2bc41c2?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Hyde Park Capital · Tampa, FL · posted Dec 26
+- [Land Intern Summer 2027 - Southwest Florida](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-southwest-florida-cbcb01a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · PulteGroup · Bonita Springs, FL · $44K-$56K yearly rate · posted Dec 21
+- [Commercial Real Estate Summer Intern](https://www.bellavego.com/jobs/transwestern-commercial-real-estate-summer-intern-eec107f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Transwestern · Miami, FL · posted Dec 1
+- [2027 Summer Internship - Asset Management](https://www.bellavego.com/jobs/rialto-capital-2027-summer-internship-asset-management-542240f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Rialto Capital · Miami, FL · posted Nov 27
+- [Summer 2027 Land Intern](https://www.bellavego.com/jobs/d-r-horton-summer-2027-land-intern-5ed806d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · D.R. Horton · Tampa, Davenport, Panama City +2 · posted Nov 17
 
 **Closing in the next 31 days (3 jobs)**
 
@@ -14,14 +22,6 @@ Summer 2027 finance internships still open in Miami, Tampa, Orlando, Jacksonvill
 - [More closing dates](#more-closing-dates)
 
 Jump to: [Investment banking (2)](#investment-banking-2) · [Trading, hedge funds and quant (1)](#trading-hedge-funds-and-quant-1) · [Real estate (11)](#real-estate-11)
-
-**Newest free jobs**
-
-- [2027 Investment Banking Summer Analyst Program](https://www.bellavego.com/jobs/hyde-park-capital-2027-investment-banking-summer-analyst-program-2bc41c2?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Hyde Park Capital · Tampa, FL · posted Dec 26
-- [Land Intern Summer 2027 - Southwest Florida](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-southwest-florida-cbcb01a?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · PulteGroup · Bonita Springs, FL · $44K-$56K yearly rate · posted Dec 21
-- [Commercial Real Estate Summer Intern](https://www.bellavego.com/jobs/transwestern-commercial-real-estate-summer-intern-eec107f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Transwestern · Miami, FL · posted Dec 1
-- [2027 Summer Internship - Asset Management](https://www.bellavego.com/jobs/rialto-capital-2027-summer-internship-asset-management-542240f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · Rialto Capital · Miami, FL · posted Nov 27
-- [Summer 2027 Land Intern](https://www.bellavego.com/jobs/d-r-horton-summer-2027-land-intern-5ed806d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-free) · D.R. Horton · Tampa, Davenport, Panama City +2 · posted Nov 17
 
 **Closest lists:** [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law)
 
