@@ -27,13 +27,9 @@ Jump to: [Investment banking (2)](#investment-banking-2) · [Trading, hedge fund
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
-MBA and PhD programs are left out, and master's programs have their own section.
-
-**18 open postings from 10 employers on our board** (14 different jobs; some are posted once per office).
-
 **Other lists.** Finance: [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-florida/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+MBA and PhD programs are left out, and master's programs have their own section.
 
 ## More closing dates
 
@@ -71,6 +67,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Colliers](https://www.bellavego.com/firms/colliers/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.firm) | [Summer Intern](https://www.bellavego.com/jobs/colliers-summer-intern-9bf6e55?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.role) | Miami, FL |  | Nov 11 | [Apply](https://www.bellavego.com/jobs/colliers-summer-intern-9bf6e55?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.apply) |
 | [Kimco Realty](https://www.bellavego.com/firms/kimco-realty/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.firm) | [Leasing Intern](https://www.bellavego.com/jobs/kimco-realty-leasing-intern-fc56680?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.role) | Orlando, FL | $42K | Nov 2 | [Apply](https://www.bellavego.com/jobs/kimco-realty-leasing-intern-fc56680?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.apply) |
 | [JLL](https://www.bellavego.com/firms/jll/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.firm) | [Leasing Summer 2027 Internship - Orlando, FL](https://www.bellavego.com/jobs/jll-leasing-summer-2027-internship-orlando-fl-4fba1e8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.role) | Orlando, FL |  | Oct 12 | [Apply](https://www.bellavego.com/jobs/jll-leasing-summer-2027-internship-orlando-fl-4fba1e8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.apply) |
+
+## This list in numbers
+
+**18 open postings from 10 employers on our board** (14 different jobs; some are posted once per office).
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-florida/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
