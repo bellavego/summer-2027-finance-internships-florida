@@ -72,7 +72,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 **18 open postings from 10 employers on our board** (14 different jobs; some are posted once per office).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-florida/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-florida/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -83,7 +83,9 @@ Dates are the ones employers state in their own postings; most state none. [All 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.trial). Free with a Google account, no card.
