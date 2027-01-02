@@ -2,7 +2,7 @@
 
 Summer 2027 finance internships still open in Miami, Tampa, Orlando, Jacksonville and the rest of Florida, for current juniors (class of 2028): real estate, investment banking and trading.
 
-**14 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-search).
+**14 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-florida&utm_content=summer-2027-finance-internships-florida.top-account).** Free account with Google, no card. You need it to apply.
 
